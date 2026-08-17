@@ -25,7 +25,7 @@ A JWT consists of three parts:
 Header.Payload.Signature
 
 Screenshot
-![JWT Decoder Screenshot](assets/screenshot.png)
+![JWT Decoder Screenshot](assests/screenshot.png)
 
 Project Structure
 
